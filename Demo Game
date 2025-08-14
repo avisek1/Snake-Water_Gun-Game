@@ -1,0 +1,23 @@
+import random
+num = random.choice([1, -1, 0])
+user = int(input("1 for snake & -1 for water & 0 for gun \n so what is your choice: "))
+print(f"Computer choose {num}")
+print(f"You choose {user}")
+if(num == user):
+    print("It is a draw")
+else:
+    if(num == 1 and user == -1):
+        print("Computer wins") 
+    elif(num == 1 and user == 0):
+        print("You win")
+    elif(num ==-1 and user == 1):
+        print("You win")
+    elif(num ==-1 and user == 0):
+        print("Computer wins")
+    elif(num == 0 and user == 1):
+        print("Computer wins")
+    elif(num == 0 and user == -1):
+        print("You win")
+    else:
+        print("Something went wrong.")
+
